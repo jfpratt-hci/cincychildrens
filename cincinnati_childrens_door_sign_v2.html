@@ -1,0 +1,201 @@
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.1.1/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.1.1/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.1.1/700.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+.pg{display:flex;justify-content:center;padding:28px 16px 36px;font-family:'Outfit',system-ui,sans-serif;}
+.sign{width:420px;border-radius:20px;overflow:hidden;border:1px solid #D0D5DC;}
+
+/* HEADER */
+.s-head{background:#fff;padding:16px 20px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:4px solid #00B5D8;}
+.logo-row{display:flex;align-items:center;gap:12px;}
+.logo-wm{line-height:1;}
+.logo-wm .l1{font-size:13px;font-weight:400;color:#636466;letter-spacing:0.1px;}
+.logo-wm .l2{font-size:22px;font-weight:700;color:#636466;letter-spacing:-0.5px;margin-top:-2px;}
+.badge-inpt{background:#00B5D8;color:#fff;font-size:11px;font-weight:700;padding:5px 13px;border-radius:30px;letter-spacing:0.6px;text-transform:uppercase;}
+
+/* ROOM */
+.room-band{background:#484A4C;padding:14px 20px 15px;display:flex;align-items:baseline;gap:12px;}
+.room-lbl{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;color:rgba(255,255,255,0.5);}
+.room-num{font-size:44px;font-weight:700;color:#fff;letter-spacing:-2px;line-height:1;}
+.room-unit{font-size:13px;font-weight:600;color:rgba(255,255,255,0.45);align-self:flex-end;padding-bottom:5px;margin-left:4px;}
+
+/* PATIENT */
+.pt-block{background:#fff;padding:16px 20px 18px;border-bottom:1px solid #E4E8ED;}
+.pt-name{font-size:26px;font-weight:700;color:#2D2F31;letter-spacing:-0.6px;line-height:1.15;margin-bottom:8px;}
+.pt-chips{display:flex;gap:7px;flex-wrap:wrap;}
+.pt-chip{font-size:12px;font-weight:600;color:#5A6070;background:#F0F3F7;padding:4px 11px;border-radius:20px;border:1px solid #DDE3EA;}
+
+/* ALERTS */
+.al-block{background:#F7F9FC;padding:12px 20px 14px;border-bottom:1px solid #E4E8ED;}
+.blk-lbl{font-size:10px;text-transform:uppercase;letter-spacing:1.3px;font-weight:700;color:#9BAEC5;margin-bottom:9px;}
+.al-row{display:flex;flex-wrap:wrap;gap:7px;}
+.a-pill{display:flex;align-items:center;gap:6px;padding:5px 12px 5px 9px;border-radius:30px;font-size:12px;font-weight:700;border:1.5px solid;}
+.a-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;}
+.a-fall{background:#FFF8ED;color:#7C4900;border-color:#F0C87A;}.a-fall .a-dot{background:#D07A00;}
+.a-contact{background:#FFF1F2;color:#881824;border-color:#F5A3B0;}.a-contact .a-dot{background:#C01E2E;}
+.a-npo{background:#F0FAFD;color:#006E87;border-color:#7ED6E8;}.a-npo .a-dot{background:#00B5D8;}
+
+/* CARE TEAM */
+.tm-block{padding:14px 20px 16px;background:#F4F7FA;border-bottom:1px solid #E4E8ED;}
+.tm-list{display:flex;flex-direction:column;gap:8px;}
+.tm-card{background:#fff;border:1px solid #DDE3EA;border-radius:12px;padding:10px 14px;display:flex;align-items:center;gap:12px;}
+.tm-av{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0;border:1.5px solid;}
+.tm-av.av-cyan{background:#E0F6FA;color:#007A91;border-color:#80D9EA;}
+.tm-av.av-pink{background:#FCE8F2;color:#9A1155;border-color:#F0A0C8;}
+.tm-av.av-purple{background:#F2EAF9;color:#6B3D8F;border-color:#C8A0E0;}
+.tm-info{flex:1;min-width:0;}
+.tm-name{font-size:14px;font-weight:600;color:#2D2F31;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.tm-detail{font-size:11px;color:#7B8BA6;margin-top:1px;}
+.tm-role{font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px;flex-shrink:0;white-space:nowrap;}
+.role-att{color:#007A91;background:#E0F6FA;}
+.role-rn{color:#9A1155;background:#FCE8F2;}
+.role-res{color:#6B3D8F;background:#F2EAF9;}
+
+/* INFO STRIP */
+.info-strip{display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid #E4E8ED;}
+.i-cell{background:#fff;padding:12px;text-align:center;border-right:1px solid #E4E8ED;}
+.i-cell:last-child{border-right:none;}
+.i-lbl{font-size:9px;text-transform:uppercase;letter-spacing:1px;font-weight:700;color:#9BAEC5;margin-bottom:3px;}
+.i-val{font-size:14px;font-weight:600;color:#2D2F31;}
+
+/* FOOTER */
+.s-foot{background:#484A4C;padding:11px 20px;display:flex;align-items:center;justify-content:space-between;}
+.f-brand .f-nm{font-size:13px;font-weight:700;color:#fff;letter-spacing:0.3px;}
+.f-brand .f-sb{font-size:10px;color:rgba(255,255,255,0.4);margin-top:1px;}
+.f-div{width:1px;height:26px;background:rgba(255,255,255,0.18);margin:0 8px;}
+.f-clk{text-align:right;}
+.f-time{font-size:16px;font-weight:600;color:#fff;}
+.f-date{font-size:10px;color:rgba(255,255,255,0.45);margin-top:1px;}
+</style>
+
+<div class="pg">
+<div class="sign">
+
+  <!-- HEADER with real CCHMC logo mark recreation -->
+  <div class="s-head">
+    <div class="logo-row">
+      <!-- SVG recreation of the CCHMC circular mark -->
+      <svg viewBox="0 0 54 54" width="50" height="50" xmlns="http://www.w3.org/2000/svg">
+        <!-- Magenta/pink - left side large arc from top around to bottom -->
+        <path d="M27 6 A21 21 0 1 0 27 48" stroke="#DE1B7A" stroke-width="14" fill="none" stroke-linecap="round"/>
+        <!-- Cyan - upper right arc from top clockwise -->
+        <path d="M27 6 A21 21 0 0 1 44 18" stroke="#00B5D8" stroke-width="11.5" fill="none" stroke-linecap="round"/>
+        <!-- Purple - lower right arc to bottom -->
+        <path d="M44 36 A21 21 0 0 1 27 48" stroke="#9B5BAA" stroke-width="11.5" fill="none" stroke-linecap="round"/>
+        <!-- Green leaf emerging at top-left -->
+        <ellipse cx="21" cy="8" rx="6" ry="9" fill="#8DC63E" transform="rotate(-25 21 8)"/>
+        <!-- Overlap blend hint at green-cyan junction -->
+        <ellipse cx="27" cy="7" rx="4" ry="5" fill="#5BC8A0" opacity="0.7"/>
+      </svg>
+      <div class="logo-wm">
+        <div class="l1">Cincinnati</div>
+        <div class="l2">Children's</div>
+      </div>
+    </div>
+    <div class="badge-inpt">Inpatient</div>
+  </div>
+
+  <!-- ROOM BAND -->
+  <div class="room-band">
+    <span class="room-lbl">Room</span>
+    <span class="room-num">4B-412</span>
+    <span class="room-unit">Cardiac Care Unit</span>
+  </div>
+
+  <!-- PATIENT -->
+  <div class="pt-block">
+    <div class="pt-name">Emma J. Thompson</div>
+    <div class="pt-chips">
+      <div class="pt-chip">Age 7</div>
+      <div class="pt-chip">DOB: Mar 15, 2018</div>
+      <div class="pt-chip">Admitted Apr 14, 2026</div>
+    </div>
+  </div>
+
+  <!-- ALERTS -->
+  <div class="al-block">
+    <div class="blk-lbl">Active Alerts</div>
+    <div class="al-row">
+      <div class="a-pill a-fall"><div class="a-dot"></div>Fall Risk</div>
+      <div class="a-pill a-contact"><div class="a-dot"></div>Contact Precautions</div>
+      <div class="a-pill a-npo"><div class="a-dot"></div>NPO After Midnight</div>
+    </div>
+  </div>
+
+  <!-- CARE TEAM -->
+  <div class="tm-block">
+    <div class="blk-lbl">Care Team</div>
+    <div class="tm-list">
+
+      <div class="tm-card">
+        <div class="tm-av av-cyan">SC</div>
+        <div class="tm-info">
+          <div class="tm-name">Dr. Sarah Chen, MD</div>
+          <div class="tm-detail">Pediatric Cardiology</div>
+        </div>
+        <div class="tm-role role-att">Attending</div>
+      </div>
+
+      <div class="tm-card">
+        <div class="tm-av av-pink">MR</div>
+        <div class="tm-info">
+          <div class="tm-name">Maria Rodriguez, RN</div>
+          <div class="tm-detail">Registered Nurse · 4B Unit</div>
+        </div>
+        <div class="tm-role role-rn">Nurse</div>
+      </div>
+
+      <div class="tm-card">
+        <div class="tm-av av-purple">JP</div>
+        <div class="tm-info">
+          <div class="tm-name">Dr. James Park</div>
+          <div class="tm-detail">Resident Physician · PGY-2</div>
+        </div>
+        <div class="tm-role role-res">Resident</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- INFO STRIP -->
+  <div class="info-strip">
+    <div class="i-cell"><div class="i-lbl">Diet</div><div class="i-val">Regular</div></div>
+    <div class="i-cell"><div class="i-lbl">Language</div><div class="i-val">English</div></div>
+    <div class="i-cell"><div class="i-lbl">Code Status</div><div class="i-val">Full Code</div></div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="s-foot">
+    <div class="f-brand">
+      <div class="f-nm">HCI ONE</div>
+      <div class="f-sb">Digital Door Sign</div>
+    </div>
+    <div class="f-div"></div>
+    <div class="f-clk">
+      <div class="f-time" id="ft2">--:-- --</div>
+      <div class="f-date" id="fd2">Loading...</div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<script>
+(function(){
+  function p(n){return String(n).padStart(2,'0');}
+  function tick(){
+    var d=new Date(),h=d.getHours(),m=d.getMinutes(),ap=h>=12?'PM':'AM';
+    h=h%12||12;
+    var el=document.getElementById('ft2');
+    if(el) el.textContent=h+':'+p(m)+' '+ap;
+    var dy=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    var mo=['January','February','March','April','May','June','July','August','September','October','November','December'];
+    var el2=document.getElementById('fd2');
+    if(el2) el2.textContent=dy[d.getDay()]+', '+mo[d.getMonth()]+' '+d.getDate();
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
